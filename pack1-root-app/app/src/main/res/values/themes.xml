@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3: هوية زمردي/ذهبي ثابتة، الأسطح تُبنى برمجياً في Ui.kt -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F3EA</item>
+        <item name="android:navigationBarColor">#F7F3EA</item>
+        <item name="android:windowBackground">#F7F3EA</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+</resources>

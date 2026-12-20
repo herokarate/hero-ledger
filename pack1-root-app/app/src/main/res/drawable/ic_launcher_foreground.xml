@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- هوية Hero دفتر: حرف H ذهبي على زمردي + سطور دفتر -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- حرف H الذهبي -->
+    <path
+        android:fillColor="#F2C66D"
+        android:pathData="M34,28 L46,28 L46,47 L62,47 L62,28 L74,28 L74,72 L62,72 L62,56 L46,56 L46,72 L34,72 Z" />
+    <!-- سطر دفتر تحت الحرف -->
+    <path
+        android:fillColor="#DCEDE4"
+        android:pathData="M34,80 L74,80 L74,85 L34,85 Z" />
+</vector>
